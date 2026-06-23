@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masood Ur Rehman | Cybersecurity Engineer & Penetration Tester</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Offensive Security Engineer & Penetration Tester specializing in web applications, Active Directory, and network security assessments. Holder of HTB CPTS certification.">
+    <meta name="keywords" content="Masood Ur Rehman, Cybersecurity, Penetration Tester, Offensive Security, Active Directory, Web Application Pentesting, Flutter, DeOldify, HackTheBox, CPTS, Pakistan">
+    <meta name="author" content="Masood Ur Rehman">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://masood.engineer/">
+    <meta property="og:title" content="Masood Ur Rehman | Cybersecurity Engineer & Penetration Tester">
+    <meta property="og:description" content="Offensive Security Engineer specializing in web applications, Active Directory, and network security assessments.">
+    <meta property="og:image" content="https://masood.engineer/assets/og-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://masood.engineer/">
+    <meta property="twitter:title" content="Masood Ur Rehman | Cybersecurity Engineer & Penetration Tester">
+    <meta property="twitter:description" content="Offensive Security Engineer specializing in web applications, Active Directory, and network security assessments.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Grid Overlay -->
+    <div class="grid-overlay"></div>
+    <div class="glow-orb glow-1"></div>
+    <div class="glow-orb glow-2"></div>
+
+    <!-- Navigation Header -->
+    <header id="site-header">
+        <div class="container navbar">
+            <a href="#" class="nav-logo">
+                <span class="logo-accent">&lt;</span>masood<span class="logo-accent">.engineer /&gt;</span>
+            </a>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li><a href="#contact" class="nav-link btn-nav">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="mobile-nav-toggle" aria-label="Toggle navigation menu">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <line x1="4" y1="6" x2="20" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="4" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- Hero Section with Terminal -->
+        <section id="hero">
+            <div class="container hero-content">
+                <div class="hero-text-block">
+                    <div class="badge-status">
+                        <span class="pulse-dot"></span>
+                        Open to Remote & Relocation
+                    </div>
+                    <h1>Masood Ur Rehman</h1>
+                    <h2>Cybersecurity Engineer & <br><span class="highlight-gradient">Penetration Tester</span></h2>
+                    <p class="hero-lead">
+                        Offensive security professional specializing in penetration testing, vulnerability assessment, and Active Directory security. Leveraging a strong software engineering foundation to identify vulnerabilities and strengthen client defenses.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+
+                <!-- Interactive Cyber Terminal -->
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="window-buttons">
+                            <span class="btn-dot btn-close"></span>
+                            <span class="btn-dot btn-minimize"></span>
+                            <span class="btn-dot btn-expand"></span>
+                        </div>
+                        <div class="terminal-title">guest@masood.engineer: ~</div>
+                        <div class="terminal-icon">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="4 17 10 11 4 5"></polyline>
+                                <line x1="12" y1="19" x2="20" y2="19"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="terminal-body" id="terminal-body">
+                        <div id="terminal-output">
+                            <div class="output-line system-msg">Initializing secure session to masood.engineer...</div>
+                            <div class="output-line system-msg">Session established. welcome guest user.</div>
+                            <div class="output-line system-msg">Type <span class="cmd-highlight">help</span> for a list of available commands.</div>
+                            <br>
+                        </div>
+                        <div class="terminal-input-line">
+                            <span class="terminal-prompt">guest@masood.engineer:~$</span>
+                            <input type="text" id="terminal-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" autofocus>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about">
+            <div class="container">
+                <h3 class="section-title"><span class="title-index">01.</span> About Me</h3>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I am an Offensive Security Engineer with a strong software engineering background, specializing in identifying, chaining, and mitigating vulnerabilities across web applications, network infrastructure, and Active Directory environments.
+                        </p>
+                        <p>
+                            My security philosophy is rooted in a deep understanding of code. Having earned a Bachelor of Science in Software Engineering, I bridge the gap between building resilient systems and executing realistic attack simulations. I hold the prestigious <a href="https://profile.hackthebox.com/profile/019de085-230c-73d5-bbd7-3c4393de5ffd/certificate/HTBCERT-A79D19F7D1" target="_blank" rel="noopener noreferrer" class="inline-cert-link">HTB Certified Penetration Testing Specialist (CPTS)</a> credential, demonstrating hands-on mastery of modern penetration testing methodologies.
+                        </p>
+                        <p>
+                            Through my freelance consulting and independent research, I focus on executing comprehensive vulnerability assessments, designing secure coding practices, and auditing APIs. I continuously sharpen my skills in security labs, developing automation tools, and conducting local Active Directory attack simulations to remain ahead of modern threat actors.
+                        </p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-inner">
+                            <div class="profile-header">
+                                <div class="profile-avatar">
+                                    <!-- Dynamic Avatar SVG -->
+                                    <svg viewBox="0 0 100 100" width="80" height="80">
+                                        <defs>
+                                            <linearGradient id="avatar-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#00E676" />
+                                                <stop offset="100%" stop-color="#6366F1" />
+                                            </linearGradient>
+                                        </defs>
+                                        <circle cx="50" cy="50" r="48" fill="none" stroke="url(#avatar-grad)" stroke-width="2" stroke-dasharray="6,4"/>
+                                        <circle cx="50" cy="50" r="40" fill="#111827" />
+                                        <!-- Code symbol -->
+                                        <path d="M38 42 L28 50 L38 58 M62 42 L72 50 L62 58 M46 62 L54 38" fill="none" stroke="#00E676" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <div class="profile-info">
+                                    <h4>Masood Ur Rehman</h4>
+                                    <p>Cybersecurity Engineer & Pentester</p>
+                                </div>
+                            </div>
+                            <ul class="profile-details">
+                                <li>
+                                    <span class="detail-label">Status</span>
+                                    <span class="detail-val status-green">Active Research</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label">Certification</span>
+                                    <span class="detail-val"><a href="https://profile.hackthebox.com/profile/019de085-230c-73d5-bbd7-3c4393de5ffd/certificate/HTBCERT-A79D19F7D1" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyber)">HTB CPTS ↗</a></span>
+                                </li>
+                                <li>
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-val">Pakistan (Remote)</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label">Interests</span>
+                                    <span class="detail-val">CTFs, Bug Bounty, OSINT</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills">
+            <div class="container">
+                <h3 class="section-title"><span class="title-index">02.</span> Technical Stack</h3>
+                <p class="section-subtitle">Categorized technologies and tools I actively utilize for penetration testing, development, and audits.</p>
+                
+                <div class="skills-container">
+                    <div class="skills-tabs">
+                        <button class="skill-tab active" data-category="offensive">Offensive Security</button>
+                        <button class="skill-tab" data-category="programming">Programming</button>
+                        <button class="skill-tab" data-category="mobile">Mobile Dev</button>
+                        <button class="skill-tab" data-category="platforms">Platforms & Tools</button>
+                    </div>
+
+                    <div class="skills-grid" id="skills-display">
+                        <!-- Content will be dynamically toggled via JS but hardcoded initial active category (offensive) is populated here for SEO/Fallback -->
+                        <div class="skill-category-group active" data-group="offensive">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Web App Pentesting</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Active Directory Attacks</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Privilege Escalation (Linux/Win)</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 88%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Network Penetration Testing</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 86%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">API Security Testing</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Binary Exploitation & Reverse Eng</span>
+                                    <span class="skill-percentage">Intermediate</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 70%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Metasploit & Burp Suite</span>
+                                    <span class="skill-percentage">Expert</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 92%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Wireshark & Nessus</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="container">
+                <h3 class="section-title"><span class="title-index">03.</span> Featured Works</h3>
+                <p class="section-subtitle">A selection of security audits and software applications I have executed and built.</p>
+                
+                <div class="projects-grid">
+                    
+                    <!-- Project 1: Web Application Penetration Assessment -->
+                    <div class="project-card">
+                        <div class="project-card-header">
+                            <div class="project-icon">
+                                <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#6366F1" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                    <path d="M12 8v4M12 16h.01" stroke-width="3"/>
+                                </svg>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-tag-def">Web Security</span>
+                            </div>
+                        </div>
+                        <h4 class="project-card-title">Web Application Penetration Assessment</h4>
+                        <p class="project-card-desc">
+                            Conducted comprehensive web application penetration testing for enterprise-level clients, identifying vulnerabilities including authorization bypasses, injection flaws, IDORs, and cross-site scripting (XSS), and delivering professional threat mitigation reports.
+                        </p>
+                        <ul class="project-tech-tags">
+                            <li>OWASP Top 10</li>
+                            <li>Burp Suite</li>
+                            <li>API Pentesting</li>
+                            <li>Remediation</li>
+                        </ul>
+                        <div class="project-meta">
+                            <span class="project-date">Oct 2024 – Dec 2024</span>
+                            <span class="project-location">USA (Remote)</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Internal Network & Active Directory Audit -->
+                    <div class="project-card">
+                        <div class="project-card-header">
+                            <div class="project-icon">
+                                <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#00E676" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+                                    <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+                                    <line x1="6" y1="6" x2="6.01" y2="6" stroke-width="3"/>
+                                    <line x1="6" y1="18" x2="6.01" y2="18" stroke-width="3"/>
+                                </svg>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-tag-def">Network Security</span>
+                            </div>
+                        </div>
+                        <h4 class="project-card-title">Internal Network & Active Directory Audit</h4>
+                        <p class="project-card-desc">
+                            Conducted simulated cyber attacks on internal network infrastructure and Active Directory domains. Identified misconfigurations, weak permissions, and privilege escalation routes, enabling stakeholders to secure internal active systems.
+                        </p>
+                        <ul class="project-tech-tags">
+                            <li>Active Directory</li>
+                            <li>BloodHound</li>
+                            <li>Nmap</li>
+                            <li>Privilege Escalation</li>
+                        </ul>
+                        <div class="project-meta">
+                            <span class="project-date">Jul 2024 – Aug 2024</span>
+                            <span class="project-location">USA (Remote)</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: DeOldify App -->
+                    <div class="project-card highlight-card">
+                        <div class="project-card-header">
+                            <div class="project-icon">
+                                <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#E040FB" stroke-width="2">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                    <circle cx="8.5" cy="8.5" r="1.5"/>
+                                    <polyline points="21 15 16 10 5 21"/>
+                                </svg>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://play.google.com/store/apps/details?id=com.masud.deoldify" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="View on Google Play Store">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="highlight-badge">Mobile App Highlight</div>
+                        <h4 class="project-card-title">DeOldify - Colorize Old Photos</h4>
+                        <p class="project-card-desc">
+                            An Android utility application designed to restore color to classic black-and-white photos. Engineered using Flutter for cross-platform visual consistency, integrating deep learning colorization API backends, and achieving thousands of installations on the Google Play Store (Discontinued).
+                        </p>
+                        <ul class="project-tech-tags">
+                            <li>Flutter</li>
+                            <li>Dart</li>
+                            <li>AI Integration</li>
+                            <li>Android SDK</li>
+                        </ul>
+                        <div class="project-meta">
+                            <span class="project-date">Mobile Development</span>
+                            <span class="project-link-inline"><a href="https://play.google.com/store/apps/details?id=com.masud.deoldify" target="_blank" rel="noopener">Google Play Store ↗</a></span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience">
+            <div class="container">
+                <h3 class="section-title"><span class="title-index">04.</span> Professional Timeline</h3>
+                <p class="section-subtitle">My professional career milestones in software engineering and penetration testing.</p>
+                
+                <div class="timeline">
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-badge">
+                            <span class="badge-dot"></span>
+                        </div>
+                        <div class="timeline-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h4 class="role-title">Independent Security Researcher</h4>
+                                    <span class="company-name">Self-Employed</span>
+                                </div>
+                                <span class="work-period">Jul 2025 – Present</span>
+                            </div>
+                            <ul class="experience-bullets">
+                                <li>Actively compete in HackTheBox and CTF challenges to sharpen offensive security, exploit development, and Active Directory attack methodologies.</li>
+                                <li>Conduct independent vulnerability research and bug bounty hunting on public web applications and APIs.</li>
+                                <li>Pursue advanced penetration testing techniques across web applications, external network layers, and Active Directory structures.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-badge">
+                            <span class="badge-dot"></span>
+                        </div>
+                        <div class="timeline-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h4 class="role-title">Freelance Cybersecurity Consultant & Software Engineer</h4>
+                                    <span class="company-name">Remote / International</span>
+                                </div>
+                                <span class="work-period">Mar 2024 – Jun 2025</span>
+                            </div>
+                            <ul class="experience-bullets">
+                                <li>Conducted web application penetration tests and network security assessments for enterprise clients across the USA and Europe.</li>
+                                <li>Identified and reported critical logical and system vulnerabilities (OWASP Top 10), directly mitigating the threat of major data breaches.</li>
+                                <li>Delivered comprehensive, professional-grade security assessment findings and threat reports for each customer engagement.</li>
+                                <li>Developed and deployed cross-platform mobile applications utilizing Flutter and Dart, integrating secure coding guidelines at all stages.</li>
+                                <li>Tested backend architecture security on enterprise systems, assessing REST/GraphQL API endpoints and authorization controls.</li>
+                                <li>Built a repeat-client base through direct professional referrals, establishing a reputation for high-quality, trusted delivery.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Education Section -->
+        <section id="certifications">
+            <div class="container">
+                <div class="dual-grid">
+                    
+                    <!-- Left: Certifications -->
+                    <div>
+                        <h3 class="section-title"><span class="title-index">05.</span> Certifications</h3>
+                        <div class="certification-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#00E676" stroke-width="2">
+                                    <rect x="4" y="4" width="16" height="16" rx="2" ry="2"/>
+                                    <path d="M9 11l3 3L22 4"/>
+                                    <path d="M12 12A4 4 0 1 1 8 8"/>
+                                </svg>
+                            </div>
+                            <div class="cert-info">
+                                <h4>HTB Certified Penetration Testing Specialist (CPTS)</h4>
+                                <p class="issuer">HackTheBox</p>
+                                <div class="badge-tag cpts-badge">Active Certification</div>
+                                <a href="https://profile.hackthebox.com/profile/019de085-230c-73d5-bbd7-3c4393de5ffd/certificate/HTBCERT-A79D19F7D1" target="_blank" rel="noopener noreferrer" class="cert-link">
+                                    Verify Credential ↗
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Education -->
+                    <div>
+                        <h3 class="section-title"><span class="title-index">06.</span> Education</h3>
+                        <div class="education-card">
+                            <div class="edu-icon">
+                                <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#6366F1" stroke-width="2">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                                    <path d="M6 12v5c0 2 2.5 3 6 3s6-1 6-3v-5"/>
+                                </svg>
+                            </div>
+                            <div class="edu-info">
+                                <h4>Bachelor of Science in Software Engineering</h4>
+                                <p class="university">Gomal University</p>
+                                <span class="edu-period">Oct 2016 – Dec 2020</span>
+                                <p class="edu-location">Pakistan</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container contact-container">
+                <div class="contact-details">
+                    <h3 class="section-title"><span class="title-index">07.</span> Contact</h3>
+                    <p class="contact-lead">
+                        I am currently open to remote opportunities, bug bounty collaborations, penetration testing engagements, or full-time relocation offers. Let's build and secure together.
+                    </p>
+                    
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <span class="info-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#00E676" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </span>
+                            <a href="mailto:masoodbarkiwork@gmail.com">masoodbarkiwork@gmail.com</a>
+                        </div>
+                        <div class="contact-info-item">
+                            <span class="info-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#00E676" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </span>
+                            <a href="tel:+923498924482">+92 349 892 4482</a>
+                        </div>
+                        <div class="contact-info-item">
+                            <span class="info-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#00E676" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </span>
+                            <span>Pakistan (Open to Relocation)</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <!-- GitHub -->
+                        <a href="https://github.com/nothing-all-glitch" target="_blank" rel="noopener noreferrer" title="GitHub Profile">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                            </svg>
+                        </a>
+                        <!-- LinkedIn -->
+                        <a href="https://linkedin.com/in/masood-ur-rehman-848400206" target="_blank" rel="noopener noreferrer" title="LinkedIn Profile">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        <!-- HackTheBox -->
+                        <a href="https://profile.hackthebox.com/profile/019de085-230c-73d5-bbd7-3c4393de5ffd" target="_blank" rel="noopener noreferrer" title="HackTheBox Profile">
+                            <!-- Custom SVG representing target/hacking/htb -->
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <circle cx="12" cy="12" r="6"/>
+                                <circle cx="12" cy="12" r="2"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-box">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Name</label>
+                            <input type="text" id="form-name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Email Address</label>
+                            <input type="email" id="form-email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" placeholder="Project collaboration..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" rows="5" placeholder="Let's talk about..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>Designed & Engineered by Masood Ur Rehman.</p>
+            <p class="footer-domain">Hosted on <a href="https://masood.engineer">masood.engineer</a></p>
+            <p class="copyright">&copy; <span id="current-year">2026</span> All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
